@@ -1,8 +1,7 @@
 # Implementation plan
 
 Akash selected **shared core + offices** for the first release, targeting v1.0.0.
-The foundation, staff/permissions, attendance/leave, office operations, basic payroll, and reports/sample data are implemented and released as v1.0.0. The remaining steps
-record intended work, not shipped capabilities or a delivery-date commitment.
+The foundation, staff/permissions, attendance/leave, office operations, basic payroll, and reports/sample data are implemented and released as v1.0.0, which is the final release. No further work is planned.
 
 ## Build order
 
@@ -50,8 +49,8 @@ using Swagger UI or the admin. Permissions prevent access to hidden staff
 and payroll records. Finished pay runs cannot be changed. The documented
 quick starts work, and README claims match observable behavior.
 
-## Later sectors
+## Out of scope
 
-Schools add teaching subjects, timetables, and cover for absent teachers.
-Clinics add duty rosters, on-call rotas, and minimum staffing per shift,
-without patient records. Their release order and versions remain undecided.
+Schools (teaching subjects, timetables, cover for absent teachers) and clinics
+(duty rosters, on-call rotas, minimum staffing per shift) were considered for
+later releases. They are not planned: v1.0.0 is the final release.
