@@ -9,7 +9,7 @@ A Django REST API for running the staff side of a small organisation: staff reco
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
 [![Django 5.2 LTS](https://img.shields.io/badge/django-5.2%20LTS-0c4b33.svg)](https://docs.djangoproject.com/en/5.2/)
 
-[Live demo](https://operations-api-ji51.onrender.com/) (until 27 December 2026) · [Download v1.0.0](https://github.com/code-kasha/operations-api/releases/latest) · [API reference](docs/api.md) · [Permissions](docs/permissions.md) · [Payroll rules](docs/payroll.md) · [Deploy it yourself](docs/deployment.md) · [Contributing](CONTRIBUTING.md)
+[Live demo](https://operations-api-ji51.onrender.com/) (until 27 December 2026) · [Download v1.0.1](https://github.com/code-kasha/operations-api/releases/latest) · [API reference](docs/api.md) · [Permissions](docs/permissions.md) · [Payroll rules](docs/payroll.md) · [Deploy it yourself](docs/deployment.md) · [Contributing](CONTRIBUTING.md)
 
 <img src="docs/images/swagger-overview.png" width="1280" alt="Swagger UI for Operations API 1.0.0: the description 'Staff, attendance, office work, payroll, and reports for one organisation. Fictional data only.', an Authorize button, and endpoints grouped under attendance and auth.">
 

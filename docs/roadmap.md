@@ -1,7 +1,7 @@
 # Implementation plan
 
 Akash selected **shared core + offices** for the first release, targeting v1.0.0.
-The foundation, staff/permissions, attendance/leave, office operations, basic payroll, and reports/sample data are implemented and released as v1.0.0, which is the final release. No further work is planned.
+The foundation, staff/permissions, attendance/leave, office operations, basic payroll, and reports/sample data are implemented and released as v1.0.0. v1.0.1 adds security updates and is the final release. No further work is planned.
 
 ## Build order
 
@@ -53,4 +53,4 @@ quick starts work, and README claims match observable behavior.
 
 Schools (teaching subjects, timetables, cover for absent teachers) and clinics
 (duty rosters, on-call rotas, minimum staffing per shift) were considered for
-later releases. They are not planned: v1.0.0 is the final release.
+later releases. They are not planned: v1.0.1 is the final release.

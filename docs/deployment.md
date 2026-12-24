@@ -4,7 +4,7 @@ The Docker image runs Operations API in production mode: Gunicorn as an unprivil
 
 ## The image
 
-Each release publishes `ghcr.io/code-kasha/operations-api`, tagged with its version (for example `v1.0.0`) and `latest`, for amd64 and arm64. To build it from a clone instead:
+Each release publishes `ghcr.io/code-kasha/operations-api`, tagged with its version (for example `v1.0.1`) and `latest`, for amd64 and arm64. To build it from a clone instead:
 
 ```sh
 docker build -t operations-api:local .

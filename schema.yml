@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Operations API
-  version: 1.0.0
+  version: 1.0.1
   description: Staff, attendance, office work, payroll, and reports for one organisation.
     Fictional data only.
 paths:

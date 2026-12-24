@@ -9,7 +9,7 @@ from django.db.utils import OperationalError
 def test_health(client):
     response = client.get("/health/")
     assert response.status_code == 200
-    assert response.data == {"status": "ok", "version": "1.0.0", "revision": "", "demo_until": None}
+    assert response.data == {"status": "ok", "version": "1.0.1", "revision": "", "demo_until": None}
 
 
 @pytest.mark.django_db
