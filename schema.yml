@@ -3037,6 +3037,7 @@ components:
           allOf:
           - $ref: '#/components/schemas/TimesheetStatusEnum'
           readOnly: true
+          default: draft
         entries:
           type: array
           items:
